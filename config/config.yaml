@@ -1,0 +1,16 @@
+default:
+  language: "en"
+  env: "qa"
+  browser: "chromium"
+  headless: false
+  base_url: "https://dotesthere.com"
+  api_base_url: "https://api.example.com"
+
+environments:
+  dev:
+    base_url: "https://dotesthere.com"
+    api_base_url: "https://api.dev.example.com"
+
+  qa:
+    base_url: "https://dotesthere.com"
+    api_base_url: "https://api.qa.example.com"
